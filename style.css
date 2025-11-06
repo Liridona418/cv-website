@@ -1,0 +1,171 @@
+/* ======== Baslayout & Body-stil ======== */
+/*Denna del sätter sidans grundstil — typsnitt, bakgrundsfärg, marginaler och centrerar innehållet horisontellt.*/
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ======== CV Container ======== */
+/*Denna del definierar huvudbehållaren för CV:t, inklusive dess maximala bredd, bakgrundsfärg, rundade hörn och skugga för att skapa en upphöjd effekt.*/
+.cv-container {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* ======== Left Column ======== */
+/*Denna del hanterar stilen för den vänstra kolumnen, inklusive bakgrundsgradient, textfärg, bredd och inre marginaler.*/
+.left-column {
+  background: linear-gradient(180deg, #1f4e79 0%, #305b8f 100%);
+  color: white;
+  width: 30%;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+}
+
+/* Profile Image */
+/*Stilar för profilbilden i den vänstra kolumnen, inklusive storlek, form och marginaler.*/
+.left-column img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #fff;
+}
+
+/* ======== Sektioner i sidokolumn ======== */
+/*Stilar för sektionerna i den vänstra kolumnen, inklusive bredd, marginaler och textjustering.Denna regel gör varje sektion i vänsterkolumnen fullbred, med 20 px mellanrum nedåt och vänsterjusterad text.*/
+.left-column section {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* ======== Rubrikstil för sidokolumn ======== */
+/* Stilar för rubriker i den vänstra kolumnen, inklusive färg, storlek, textomvandling, understrykning och marginaler.*/
+.left-column h2 {
+  color: #ecf0f1;
+  font-size: 14px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  width: 100%;
+  padding-bottom: 6px;
+  margin: 25px 0 10px;
+  letter-spacing: 1px;
+}
+
+/* List styling, Denna kod tar bort standardpunkter och marginaler i listor för en renare, kompakt layout.*/
+.left-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+/* ======== Stil för listpunkter i sidokolumn ======== */
+/* Denna kod definierar stilen för listobjekt i den vänstra kolumnen, inklusive teckenstorlek, radavstånd, färg och marginaler.*/
+.left-column li {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #f2f4f6;
+  margin-bottom: 4px;
+}
+/* ======== Länkutseende i sidokolumn ======== */
+/* Denna kod definierar stilen för länkar i den vänstra kolumnen, inklusive färg och textdekoration vid normal och hovringstillstånd.*/
+.left-column a {
+  color: #ffffff;
+  text-decoration: none;
+}
+/* ======== Länkinteraktion i sidokolumn ======== */
+/* Denna kod lägger till en understrykningseffekt när användaren hovrar över länkar i den vänstra kolumnen för att indikera interaktivitet.*/
+.left-column a:hover {
+  text-decoration: underline;
+}
+
+/* ======== Högerkolumn layout & padding ======== */
+/* Denna del hanterar stilen för den högra kolumnen, inklusive inre marginaler och flexibilitet för att fylla tillgängligt utrymme.*/
+.right-column {
+  padding: 40px;
+  flex: 1;
+}
+/* ======== Huvudrubrik i högerkolumn ======== */
+/* Denna kod formaterar namnrubriken i högerkolumnen med blå färg, versaler, extra bokstavsavstånd och utan marginaler.*/
+.right-column h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #1f4e79;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+/* ======== Stil för roll/yrkestitel ======== */
+/* Denna kod definierar stilen för yrkestiteln under namnet i högerkolumnen, inklusive färg, storlek och marginaler.Här mörkgrå färg, lätt större text och ett mellanrum nedåt.*/
+.role {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+/* ======== Sektionstitlar i högerkolumn ======== */
+/* Denna kod formaterar sektionstitlar i högerkolumnen med blå färg, versaler, understrykning och marginaler.*/
+.right-column h2 {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #1f4e79;
+  border-bottom: 2px solid #1f4e79;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+}
+/* ======== Brödtext i högerkolumn ======== */
+/* Denna kod definierar stilen för stycken och listor i högerkolumnen, inklusive teckenstorlek, färg och radavstånd för läsbarhet.*/
+.right-column p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+/* ======== Listor i högerkolumn ======== */
+/* Denna kod lägger till inre marginaler och definierar teckenstorlek och färg för listor i högerkolumnen för bättre struktur och läsbarhet.*/
+.right-column ul {
+  padding-left: 18px;
+  font-size: 14px;
+  color: #333;
+}
+/* ======== Avstånd mellan jobbposter ======== */
+/* Denna kod skapar mellanrum under varje jobbblock i högerkolumnen för bättre visuell separation.*/
+.job {
+  margin-bottom: 20px;
+}
+/* ======== Jobbtitlar i högerkolumn ======== */
+/* Denna kod formaterar jobbtitlar i högerkolumnen med blå färg, storlek och marginaler för att framhäva varje position.*/
+.job h3 {
+  font-size: 15px;
+  color: #1f4e79;
+  margin-bottom: 5px;
+}
+/* ======== Jobbdatum i högerkolumn ======== */
+/* Denna kod visar datum för varje jobb som block, med mindre grå text och lite avstånd nedåt för tydlighet.*/
+.job .date {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
+/* ======== Länkutseende i högerkolumn ======== */
+/* Denna kod definierar stilen för länkar i högerkolumnen blåa och tar bort understrykning för ett rent utseende.*/
+.right-column a {
+  color: #1f4e79;
+  text-decoration: none;
+}
+/* ======== Länkinteraktion i högerkolumn ======== */
+/* Denna kod lägger till en understrykningseffekt när användaren hovrar över länkar i högerkolumnen för att indikera interaktivitet.*/
+.right-column a:hover {
+  text-decoration: underline;
+}
